@@ -1049,6 +1049,31 @@
           </div>
         </div>
       </section>
+
+      <!-- S51. Team Workflow and Mistakes -->
+      <section class="slide" id="s51" data-title="Team Workflow & Mistakes" data-hacky="Watch out for merge conflicts and secret keys!" data-pose="warning"
+        data-notes="Use one repo, one branch per person and never push to main. Avoid merge conflicts and never commit secrets such as passwords or API keys.">
+        <div class="level-chip">LEVEL 7 · GITHUB</div>
+        <h1 class="slide-title">Workflow &amp; <span class="hl">Mistakes</span></h1>
+        <div class="content-center">
+          <div class="grid-2">
+            <div class="card card-blue" style="display:flex;flex-direction:column;gap:14px;">
+              <p class="sub-heading">✅ Team Rules</p>
+              <p class="body-text">• One repo for the team</p>
+              <p class="body-text">• One branch per person</p>
+              <p class="body-text">• NEVER push straight to <span class="hl">main</span></p>
+              <p class="body-text" style="color:var(--red);">• NEVER commit API keys / passwords!</p>
+            </div>
+            <div class="card card-yellow" style="display:flex;flex-direction:column;gap:14px;">
+              <p class="sub-heading">⚡ Fix a Merge Conflict!</p>
+              <p class="body-text">Two teammates edited Line 12:</p>
+              <button id="s51-a" class="btn tap-hint" type="button">Keep Teammate A: title = "SmartBin"</button>
+              <button id="s51-b" class="btn" type="button">Keep Teammate B: title = "EcoBin"</button>
+              <div id="s51-msg" class="small-label">Pick one version to resolve the conflict!</div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   </div>
 
